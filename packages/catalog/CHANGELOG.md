@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Databricks Claude serving endpoints (`databricks-claude-*`) are now recognized as Claude, so a `reasoning_extraction` refusal caused by other models' reasoning is retried without it instead of ending the turn ([#21172](https://github.com/can1357/oh-my-pi/issues/21172))
+
 ## [19.4.0] - 2026-11-30
 
 ### Added
